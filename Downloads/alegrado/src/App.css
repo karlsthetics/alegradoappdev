@@ -1,0 +1,19 @@
+@import './styles/globals.css';
+@import './styles/Navbar.css';
+@import './styles/Hero.css';
+@import './styles/About.css';
+@import './styles/Projects.css';
+@import './styles/Skills.css';
+@import './styles/Contact.css';
+@import './styles/Footer.css';
+
+/* App Container */
+#root {
+  min-height: 100vh;
+}
+
+/* Smooth transitions for theme changes */
+* {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+

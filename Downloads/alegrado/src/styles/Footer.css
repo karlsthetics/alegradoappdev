@@ -1,0 +1,52 @@
+/* Footer Section */
+.footer {
+  background: var(--current-card);
+  border-top: 1px solid var(--current-border);
+  padding: 2rem 0;
+  text-align: center;
+}
+
+.light-mode .footer {
+  background-color: var(--card-light);
+  border-top-color: var(--border-color-light);
+  color: var(--text-dark);
+}
+
+.dark-mode .footer {
+  background-color: var(--card-dark);
+  border-top-color: var(--border-color-dark);
+  color: var(--text-light);
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.footer p {
+  margin-bottom: 0.5rem;
+}
+
+.light-mode .footer p {
+  color: #666;
+}
+
+.dark-mode .footer p {
+  color: #aaa;
+}
+
+.footer p:last-child {
+  margin-bottom: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    padding: 0 1.5rem;
+  }
+
+  .footer p {
+    font-size: 0.95rem;
+  }
+}

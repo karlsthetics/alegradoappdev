@@ -1,0 +1,140 @@
+/* Projects Section */
+.projects {
+  background: var(--current-bg);
+}
+
+.light-mode .projects {
+  background-color: var(--bg-light);
+}
+
+.dark-mode .projects {
+  background-color: var(--bg-dark);
+}
+
+.projects-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.projects h2 {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.project-card {
+  padding: 2rem;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.light-mode .project-card {
+  background-color: var(--card-light);
+  border: 1px solid var(--border-color-light);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.dark-mode .project-card {
+  background-color: var(--card-dark);
+  border: 1px solid var(--border-color-dark);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(52, 152, 219, 0.25);
+}
+
+.project-card h3 {
+  color: var(--secondary-color);
+  margin-bottom: 1rem;
+}
+
+.project-card p {
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.light-mode .project-card p {
+  color: #666;
+}
+
+.dark-mode .project-card p {
+  color: #bbb;
+}
+
+.tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-bottom: 1.5rem;
+}
+
+.tech-tag {
+  display: inline-block;
+  padding: 0.4rem 0.9rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  background-color: var(--secondary-color);
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.tech-tag:hover {
+  background-color: var(--accent-color);
+  transform: scale(1.1);
+}
+
+.project-link {
+  display: inline-block;
+  color: var(--secondary-color);
+  font-weight: 600;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.project-link::after {
+  content: '';
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--secondary-color);
+  transition: width 0.3s ease;
+}
+
+.project-link:hover {
+  color: var(--accent-color);
+}
+
+.project-link:hover::after {
+  width: 100%;
+  background-color: var(--accent-color);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .projects-container {
+    padding: 0 1.5rem;
+  }
+
+  .projects-grid {
+    gap: 1.5rem;
+  }
+
+  .project-card {
+    padding: 1.5rem;
+  }
+
+  .projects h2 {
+    font-size: 2rem;
+  }
+}
